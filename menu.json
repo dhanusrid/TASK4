@@ -1,0 +1,19 @@
+
+{
+    "categories": [
+      {
+        "name": "Starters",
+        "items": [
+          { "id": 1, "name": "Veg Soup", "price": 120, "veg": true },
+          { "id": 2, "name": "Chicken 65", "price": 180, "veg": false }
+        ]
+      },
+      {
+        "name": "Main Course",
+        "items": [
+          { "id": 3, "name": "Veg Biryani", "price": 200, "veg": true },
+          { "id": 4, "name": "Chicken Biryani", "price": 260, "veg": false }
+        ]
+      }
+    ]
+  }
